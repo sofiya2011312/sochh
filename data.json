@@ -1,0 +1,26 @@
+[
+    {
+        "id": "park",
+        "name": "Парк Первого Президента",
+        "image": "https://krisha-photos.kcdn.online/content/91/802756b995486c88c-952kyiewz11-2016park-pervogo-prezidenta-v-almaty-podelyat-na-sem-tematicheskih-zon.jpg",
+        "weatherLocation": "Almaty"
+    },
+    {
+        "id": "koktobe",
+        "name": "Кок-Тобе",
+        "image": "https://kaztag.kz/upload/resize_cache/iblock/fb4/881_500_2/Snimok-ekrana-2023_05_02-v-13.29.50.png?1750446672795314",
+        "weatherLocation": "Almaty"
+    },
+    {
+        "id": "medeu",
+        "name": "Медеу",
+        "image": "https://s.zagranitsa.com/images/articles/4727/870x486/4a92a3b4dd235b38f27c600cc946d00b.jpg?1476776858",
+        "weatherLocation": "Medeu"
+    },
+    {
+        "id": "shymbulak",
+        "name": "Шымбулак",
+        "image": "https://cdn.ingos.ru/images/blog/gornolyzhnyj-kurort-shymbulak.jpg",
+        "weatherLocation": "Shymbulak"
+    }
+]
